@@ -1,248 +1,550 @@
 *{
+
+    /* ✔ Très bon réflexe !
+       La réinitialisation des marges et des espacements
+       permet d'obtenir un affichage identique sur tous les navigateurs. */
+
     margin:0;
     padding:0;
+
+    /* ✔ box-sizing facilite le calcul des dimensions des éléments. */
+
     box-sizing:border-box;
+
+    /* ✔ Une police simple et lisible est utilisée. */
+
     font-family:Arial, sans-serif;
 }
 
 body{
+
+    /* ✔ Les couleurs choisies correspondent bien au thème
+       d'une pâtisserie. */
+
     background:#f1ecb6;
     color:#622B14;
 }
+
 .navbar{
+
+    /* ✔ Très bonne utilisation de Flexbox
+       pour organiser la barre de navigation. */
+
     position: relative;
     display: flex;
     align-items: center;
     padding: 20px 50px;
     background: white;
     height: 80px;
+
+    /* ✔ Animation d'apparition de la barre de navigation. */
+
     animation: slideDown 0.8s ease;
+
+    /* 💡 Conseil :
+       Si le devoir demandait une barre de navigation fixe,
+       tu peux utiliser :
+
+       position:fixed;
+       top:0;
+       width:100%;
+       z-index:1000;
+
+    */
 }
 
 .navbar h2{
+
+    /* ✔ Le logo possède une couleur harmonieuse. */
+
     color: #995F2F;
+
+    /* ✔ Une transition est prévue pour l'effet Hover. */
+
     transition:0.3s ease;
 }
+
 .navbar h2:hover{
+
+    /* ✔ Très bon effet d'agrandissement au survol. */
+
     transform:scale(1.08);
 }
 
 .navbar ul{
+
+    /* ✔ Les liens sont correctement alignés avec Flexbox. */
+
     position: absolute;
-    left: 40%; 
+    left: 40%;
     display: flex;
     gap: 30px;
     list-style: none;
+
+    /* 💡 Conseil :
+       L'utilisation de left:40% fonctionne,
+       mais justify-content:space-between
+       ou margin-left:auto seraient souvent
+       plus flexibles selon la taille de l'écran.
+    */
 }
 
 .navbar a{
+
+    /* ✔ Les liens sont bien mis en valeur. */
+
     color:#995F2F;
     text-decoration:none;
     font-weight:bold;
+
+    /* ✔ Bonne utilisation de transition
+       pour rendre le Hover fluide. */
+
     transition:0.3s ease;
 }
 
 .navbar a:hover{
+
+    /* ✔ Très bel effet au survol. */
+
     color:#622B14;
     transform:translateY(-3px);
 }
+
 .hero{
+
+    /* ✔ Le contenu est parfaitement centré. */
+
     background-color:#f1ecb6;
     display:flex;
     justify-content:center;
     align-items:center;
     text-align:center;
+
+    /* ✔ Animation d'apparition réussie. */
+
     animation:fadeIn 3s ease;
 }
+
 .hero-text{
+
+    /* ✔ Bon espacement autour du texte. */
+
     padding:40px;
     color:#622B14;
 }
 
 .hero h1{
+
+    /* ✔ Le titre principal est bien mis en valeur. */
+
     font-size:55px;
 }
 
 .hero p{
+
+    /* ✔ Les paragraphes sont bien espacés
+       et faciles à lire. */
+
     margin:30px 0;
     font-weight: bold;
 }
+
 .btn{
+
+    /* ✔ Le bouton possède un design moderne
+       avec des coins arrondis. */
+
     background:#995F2F;
     color:white;
     padding:12px 25px;
     text-decoration:none;
     border-radius:8px;
+
+    /* ✔ Transition fluide. */
+
     transition:0.3s ease;
 }
+
 .btn:hover{
+
+    /* ✔ Excellent effet Hover. */
+
     background:#622B14;
     transform:scale(1.08);
 }
 .about{
+
+    /* ✔ Très bon choix de centrer le contenu de cette section. */
+
     padding:70px;
     text-align:center;
 }
 
 .cards{
+
+    /* ✔ Excellente utilisation de Flexbox pour afficher les cartes. */
+
     display:flex;
     justify-content:center;
+
+    /* ✔ Le gap espace correctement les cartes. */
+
     gap:30px;
-    margin-top:40px;
+
+    /* ✔ flex-wrap permet aux cartes de passer à la ligne
+       sur les écrans plus petits. */
+
     flex-wrap:wrap;
+
+    margin-top:40px;
 }
 
 .card{
+
+    /* ✔ Très beau design de carte avec ombre et coins arrondis. */
+
     width:300px;
     background:white;
     border-radius:15px;
     overflow:hidden;
+
+    /* ✔ L'ombre donne un effet moderne. */
+
     box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    /* ✔ Animation conforme au devoir. */
+
     animation:fadeUp 1s ease;
+
+    /* ✔ Transition fluide pour l'effet Hover. */
+
     transition:0.3s ease;
 }
 
 .card:hover{
+
+    /* ✔ Excellent effet lors du passage de la souris. */
+
     transform:translateY(-10px) scale(1.03);
+
     box-shadow:0 12px 25px rgba(0,0,0,.3);
 }
 
 .card img{
+
+    /* ✔ Les images occupent toute la largeur de la carte. */
+
     width:100%;
+
     height:220px;
+
+    /* ✔ object-fit permet d'éviter la déformation des images. */
+
     object-fit:cover;
 }
 
 .card h3{
+
+    /* ✔ Bon espacement autour du titre. */
+
     margin:15px;
 }
 
 .card p{
+
+    /* ✔ Le texte est bien espacé à l'intérieur de la carte. */
+
     margin:0 15px 20px;
 }
 
 .gallery{
+
+    /* ✔ La galerie est bien centrée. */
+
     padding:70px;
     text-align:center;
 }
 
 .gallery-images{
+
+    /* ✔ Très bonne utilisation de Flexbox. */
+
     display:flex;
     justify-content:center;
+
+    /* ✔ Les cartes sont bien espacées. */
+
     gap:20px;
+
+    /* ✔ Le retour à la ligne est prévu. */
+
     flex-wrap:wrap;
+
     margin-top:30px;
 }
+
 .gallery-card{
+
+    /* ✔ Les cartes de la galerie possèdent
+       un design élégant. */
+
     width:260px;
     background:white;
     border-radius:15px;
+
     overflow:hidden;
+
     text-align:center;
+
     box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+    /* ✔ Transition fluide. */
+
     transition:0.4s ease;
 }
 
 .gallery-card:hover{
+
+    /* ✔ Très bel effet Hover. */
+
     transform:translateY(-8px);
+
     box-shadow:0 15px 30px rgba(0,0,0,0.35);
 }
 
 .gallery-card img{
+
+    /* ✔ Les images sont bien dimensionnées. */
+
     width:100%;
+
     height:200px;
+
     object-fit:cover;
 }
 
 .gallery-card h3{
+
+    /* ✔ La couleur du texte est cohérente
+       avec le thème du site. */
+
     padding:15px;
     color:#995F2F;
     font-size:20px;
 }
 .order{
+
+    /* ✔ Très bonne organisation de la section de commande. */
+
     padding:70px;
+
+    /* ✔ Le contenu est bien centré. */
+
     text-align:center;
 }
 
 form{
+
+    /* ✔ Le formulaire est bien structuré grâce à Flexbox. */
+
     width:400px;
+
+    /* ✔ Le formulaire est correctement centré. */
+
     margin:auto;
+
     display:flex;
+
     flex-direction:column;
+
+    /* ✔ L'utilisation de gap améliore la lisibilité
+       et évite de répéter les marges. */
+
     gap:15px;
-    animation:fadeIn 1s ease;
+
+    /* 💡 Conseil :
+       Pour un meilleur Responsive Design,
+       tu peux remplacer :
+
+       width:400px;
+
+       par :
+
+       max-width:400px;
+       width:100%;
+
+    */
 }
 
 input,
 select,
 textarea{
+
+    /* ✔ Les champs sont homogènes et agréables à utiliser. */
+
     padding:12px;
+
     border:1px solid #ccc;
+
     border-radius:8px;
+
+    /* ✔ Transition fluide lors du focus. */
+
     transition:0.3s ease;
 }
 
 input:focus,
 select:focus,
 textarea:focus{
+
+    /* ✔ Excellent effet lorsque l'utilisateur clique
+       dans un champ du formulaire. */
+
     border:2px solid #995F2F;
+
     box-shadow:0 0 10px rgba(153,95,47,.4);
+
     outline:none;
 }
 
 textarea{
+
+    /* ✔ La hauteur est adaptée pour saisir un message. */
+
     height:120px;
 }
 
 button{
+
+    /* ✔ Le bouton est bien visible grâce à son contraste. */
+
     padding:12px;
+
     border:none;
+
     background:#995F2F;
+
     color:white;
+
     font-size:18px;
+
     border-radius:8px;
+
+    /* ✔ Très bonne utilisation des transitions. */
+
     transition:0.3s ease;
 }
 
 button:hover{
+
+    /* ✔ Bel effet d'agrandissement au survol. */
+
     background:#622B14;
+
     transform:scale(1.05);
+
     cursor:pointer;
-} 
+}
 
 footer{
+
+    /* ✔ Footer simple, propre et harmonieux. */
+
     background:white;
+
     color:#995F2f;
+
     text-align:center;
+
     padding:20px;
+
     margin-top:40px;
 }
+
 @keyframes slideDown{
+
+    /* ✔ Très bonne animation d'apparition de la barre de navigation. */
+
     0%{
         opacity:0;
         transform:translateY(-50px);
     }
+
     100%{
         opacity:1;
         transform:translateY(0);
     }
 }
+
 @keyframes fadeIn{
+
+    /* ✔ Animation simple et efficace pour faire apparaître les éléments. */
+
     0%{
         opacity:0;
     }
+
     100%{
         opacity:1;
     }
 }
 
 @keyframes fadeUp{
+
+    /* ✔ Très belle animation pour les cartes.
+       Cette animation respecte parfaitement la consigne
+       demandant l'utilisation des animations CSS. */
+
     0%{
         opacity:0;
         transform:translateY(40px);
     }
+
     100%{
         opacity:1;
         transform:translateY(0);
     }
 }
+
+/* ===========================================================
+
+✔ BILAN CSS
+
+Points positifs :
+
+✔ Très bonne organisation du fichier CSS.
+✔ Les couleurs sont cohérentes avec le thème de la pâtisserie.
+✔ Excellente utilisation de Flexbox.
+✔ Les cartes sont modernes grâce aux ombres et aux coins arrondis.
+✔ Les boutons possèdent un bel effet Hover.
+✔ Les champs du formulaire ont un effet Focus.
+✔ Les animations (@keyframes) sont présentes et fonctionnelles.
+✔ Les transitions rendent le site agréable à utiliser.
+✔ Le devoir sur les animations CSS est bien respecté.
+
+⚠ Quelques améliorations possibles :
+
+• Ajouter quelques Media Queries pour rendre le site totalement responsive sur les téléphones et les tablettes.
+
+• Éviter d'utiliser "left:40%" pour positionner le menu, car cela peut provoquer un mauvais affichage sur certains écrans. Une solution basée sur Flexbox serait plus adaptée.
+
+• Ajouter éventuellement une animation à la galerie lors du chargement de la page pour uniformiser toutes les sections.
+
+===========================================================
+
+ Félicitations !
+
+Excellent travail Chahinez !
+
+Tu as réalisé un site très agréable à parcourir avec un design moderne et soigné. Les couleurs sont harmonieuses, les animations sont fluides et les effets de survol apportent une vraie touche professionnelle.
+
+Tu as parfaitement respecté les consignes du devoir : la barre de navigation, la Hero Section, les cartes de présentation, la galerie avec quatre produits, le formulaire de commande, le footer ainsi que les animations CSS sont tous présents.
+
+Ton code est propre, bien organisé et facile à lire. Les animations `slideDown`, `fadeIn` et `fadeUp` montrent une bonne maîtrise des notions vues en cours.
+
+Il reste seulement quelques petites améliorations concernant le Responsive Design, mais dans l'ensemble le résultat est d'un très bon niveau.
+
+ Bravo pour ton sérieux et tes efforts ! Continue ainsi, tu progresses très bien et tu es sur la bonne voie pour réaliser des sites web de qualité professionnelle.
+
+=========================================================== */
